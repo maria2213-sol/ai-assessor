@@ -1,0 +1,52 @@
+Backup Timestamp: 2025-11-14_07-02-24
+Environment: production
+
+Git Information:
+  Current Branch: maria
+  Current Commit: 12469c8feee0c90aa576d52878728cd840d2ee75
+  Current Tag: 12469c8f
+  Current Version: 
+
+Recent Commits:
+12469c8f Update team member from Stephan to Yohanan
+1ffd343a Read Me File
+f98a8417 Read ME
+6f804499 Read Me COMMIT 2
+2785d1b8 Read me edit
+c0111950 Sprint 2 Commit
+
+Git Status:
+A  DEPLOYMENT_CHECKLIST_CARD.md
+A  DEPLOYMENT_PLANNING_TEMPLATE.md
+A  INCIDENT_RESPONSE_GUIDE.md
+A  ROLLBACK_PACKAGE_SUMMARY.txt
+A  ROLLBACK_QUICK_REFERENCE.md
+A  ROLLBACK_STRATEGY.md
+A  ROLLBACK_SYSTEM_README.md
+M  node_modules/.package-lock.json
+A  node_modules/@rollup/rollup-linux-x64-gnu/README.md
+A  node_modules/@rollup/rollup-linux-x64-gnu/package.json
+A  node_modules/@rollup/rollup-linux-x64-gnu/rollup.linux-x64-gnu.node
+A  node_modules/@rollup/rollup-linux-x64-musl/README.md
+A  node_modules/@rollup/rollup-linux-x64-musl/package.json
+A  node_modules/@rollup/rollup-linux-x64-musl/rollup.linux-x64-musl.node
+M  package-lock.json
+A  scripts/backup.sh
+A  scripts/rollback.sh
+?? backups/
+
+Git Diff with Previous Tag:
+
+
+Dependencies Versions:
+Backend:
+  Node.js: v22.21.1
+  npm: 9.8.1
+  ai-assessor-phase1-backend@0.0.1 /workspaces/ai-assessor/backend
+├── UNMET DEPENDENCY @prisma/client@^6.17.1
+├── UNMET DEPENDENCY cors@^2.8.5
+├── UNMET DEPENDENCY dotenv@^17.2.3
+├── UNMET DEPENDENCY express@^4.19.2
+├── UNMET DEPENDENCY openai@^6.5.0
+└── UNMET DEPENDENCY prisma@^6.17.1
+

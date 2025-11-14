@@ -1,0 +1,12 @@
+Backup Manifest - 2025-11-14_07-02-24
+
+Environment: production
+Version: 12469c8f
+
+Backed Up Files:
+  /workspaces/ai-assessor/backups/BACKUP_MANIFEST_2025-11-14_07-02-24.txt (99)
+
+Restore Instructions:
+  1. Database: cp backups/db-backup-2025-11-14_07-02-24.sqlite backend/prisma/dev.sqlite
+  2. Environment: cp backups/.env.backup-2025-11-14_07-02-24 .env
+  3. Run rollback script: ./scripts/rollback.sh <version>
